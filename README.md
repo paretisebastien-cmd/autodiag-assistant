@@ -80,3 +80,10 @@ Si l'ordre des fiches dans le tableau `tutos` change, renommer les images en con
 - Boutons de renvoi depuis chaque code vers l'onglet de diagnostic ou la fiche tuto pertinente.
 - **Ma liste de codes** : ajout de codes lus à la valise / CLIP (DF Renault compris) avec le libellé exact et des notes ; stockage local, inclus dans l'export JSON.
 - Les codes DF Renault ne sont volontairement pas listés en masse : un même numéro peut désigner des défauts différents selon le calculateur. Seul DF101 reste documenté, avec ses réserves.
+
+## Codes DF (V5.5)
+
+- Recherche tolérante : `DF101`, `DF 101`, `df-101` ou `DF53` (zéros omis) retrouvent le même code.
+- Un code absent affiche une carte explicative avec un bouton « Ajouter à ma liste » qui préremplit le formulaire (code + libellé de la valise / CLIP).
+- Les champs « code défaut » des onglets FAP et Injection acceptent le même format et affichent le **défaut associé** quand le code est dans la bibliothèque ou dans ta liste.
+- Aucune table DF n'est intégrée : les sources se contredisent selon le calculateur (DF101 ou DF053 n'ont pas le même sens partout). Tes propres relevés font foi.
