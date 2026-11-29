@@ -73,3 +73,10 @@ Les textes et photos des sites Oscaro, Autodoc & co sont protégés : ils ne son
 Si l'ordre des fiches dans le tableau `tutos` change, renommer les images en conséquence.
 
 **Liens (V5.3).** Chaque fiche renvoie vers le catalogue Oscaro Clio IV et le guide Autodoc Club Clio Grandtour IV (carrosserie Estate). Les fiches vidange, filtre à air, filtre d'habitacle, freins et train avant ont en plus un lien direct vers le tutoriel Oscaro correspondant. Pour en ajouter, compléter `tutoLinks` (clé = titre exact de la fiche).
+
+## Codes défauts enrichis (V5.4)
+
+- Bibliothèque portée d'une quarantaine à une centaine de codes génériques SAE (suralimentation, EGR, débitmètre, capteurs de température, FAP, températures d'échappement, rail et injecteurs, ratés de combustion, préchauffage, tension, freins, bus CAN). Chaque entrée affiche le **défaut associé** (libellé normalisé) et **ce qu'il faut vérifier**.
+- Boutons de renvoi depuis chaque code vers l'onglet de diagnostic ou la fiche tuto pertinente.
+- **Ma liste de codes** : ajout de codes lus à la valise / CLIP (DF Renault compris) avec le libellé exact et des notes ; stockage local, inclus dans l'export JSON.
+- Les codes DF Renault ne sont volontairement pas listés en masse : un même numéro peut désigner des défauts différents selon le calculateur. Seul DF101 reste documenté, avec ses réserves.
