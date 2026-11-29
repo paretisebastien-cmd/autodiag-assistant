@@ -1,4 +1,4 @@
-# AutoDiag Clio IV — V2 atelier (prototype local)
+# AutoDiag Clio IV — V4 atelier (prototype local)
 
 Application web autonome ciblant la Renault Clio IV Estate Intens 1.5 dCi 90 de 2018, boîte manuelle 5 rapports.
 
@@ -27,8 +27,15 @@ Créer un dépôt, déposer `index.html` et `README.md` à la racine, puis Setti
 - Aucun déclenchement de régénération forcée, aucune commande d'actionneur, aucune procédure de desserrage haute pression.
 - Les schémas sont pédagogiques et ne remplacent pas les plans constructeur.
 
-## Mode diagnostic sans matériel (ajout V3)
+## Mode diagnostic sans matériel (V3)
 
 Un onglet « Sans matériel » propose des parcours guidés pour le FAP, l'injection diesel, le turbo, l'EGR, le démarrage, les fumées/fuites, les bruits et le freinage/direction/transmission. Il s'appuie sur les observations et contrôles visuels accessibles sans valise ni démontage. Les résultats distinguent les causes possibles des éléments qui ne peuvent pas être confirmés sans mesures. Les contrôles cochés et les observations peuvent être enregistrés dans l'historique local.
 
 Le mode ne lit pas les calculateurs et ne remplace pas un diagnostic professionnel. Respecter les consignes de sécurité affichées, notamment en cas de fuite de carburant, voyant STOP, surchauffe, défaut de freinage ou de direction.
+
+
+## Diagnostic approfondi du train avant (ajout V4)
+
+Dans le diagnostic général, choisir « Bruit anormal », puis « Claquement » et une zone « Avant gauche » ou « Avant droite » pour afficher automatiquement un niveau 2. Il demande dans quelles circonstances le bruit survient (bosses, virage, freinage, accélération/décélération, braquage à l'arrêt), son rythme, le côté perçu, les interventions récentes et les signes de sécurité. Les pistes sont ensuite affinées : biellettes/silentblocs de barre stabilisatrice, triangle/rotule, coupelle/roulement supérieur, freinage, cardan/transmission ou supports moteur/boîte. Les réponses non renseignées ne sont pas interprétées comme des symptômes présents.
+
+Le niveau 2 ne remplace pas un contrôle physique du train avant. En cas de vibration forte, roue semblant inclinée, jeu, direction instable ou claquement violent/soudain, immobiliser le véhicule en sécurité et faire contrôler avant de reprendre la route. Ne pas se glisser sous un véhicule non sécurisé et ne pas provoquer volontairement le bruit.
